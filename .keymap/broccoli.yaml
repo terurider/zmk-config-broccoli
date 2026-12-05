@@ -11,9 +11,9 @@ layers:
   - I
   - O
   - P
-  - ⌃
-  - A
-  - {t: S, h: '$$mdi:apple-keyboard-command$$'}
+  - $$mdi:apple-keyboard-shift$$
+  - {t: A, h: '$$mdi:apple-keyboard-shift$$'}
+  - S
   - {t: D, h: '$$mdi:apple-keyboard-option$$'}
   - {t: F, h: '$$mdi:apple-keyboard-shift$$'}
   - {t: G, h: ⌃}
@@ -21,20 +21,20 @@ layers:
   - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
   - {t: K, h: '$$mdi:apple-keyboard-option$$'}
   - {t: L, h: '$$mdi:apple-keyboard-command$$'}
-  - {t: '-', h: layer3}
+  - {t: +, h: '$$mdi:apple-keyboard-shift$$'}
   - VOLUME DOWN
-  - $$mdi:apple-keyboard-shift$$
-  - Z
-  - X
-  - C
+  - ⌃
+  - {t: Z, h: ⌃}
+  - {t: X, h: '$$mdi:apple-keyboard-command$$'}
+  - {t: C, h: '$$mdi:apple-keyboard-option$$'}
   - V
   - B
   - N
   - M
-  - ','
-  - .
-  - /
-  - VOLUME UP
+  - {t: ',', h: '$$mdi:apple-keyboard-option$$'}
+  - {t: ., h: '$$mdi:apple-keyboard-command$$'}
+  - {t: '-', h: ⌃}
+  - ESC
   - $$mdi:backspace$$
   - {t: '$$mdi:keyboard-space$$', h: layer1}
   - {t: '$$mdi:keyboard-return$$', h: layer2}
@@ -132,10 +132,10 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - ⌃
   - ''
-  - $$mdi:chevron-left$$
-  - $$mdi:chevron-down$$
-  - $$mdi:chevron-right$$
-  - {type: held}
+  - {t: '$$mdi:chevron-left$$', type: held}
+  - {t: '$$mdi:chevron-down$$', type: held}
+  - {t: '$$mdi:chevron-right$$', type: held}
+  - ''
   - ''
   - ''
   - ''
@@ -173,7 +173,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - ''
   - ''
   - {t: ▽, type: trans}
