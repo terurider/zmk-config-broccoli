@@ -17,37 +17,37 @@
 
         default_layer {
             bindings = <
-                  &kp Q                  &kp W              &kp E              &kp R                  &kp T               &kp Y             &kp U                   &kp I                   &kp O                 &kp P
-&kp LEFT_SHIFT    &hmr_l LEFT_SHIFT A    &kp S              &hmr_l LEFT_ALT D  &hmr_l_2 LEFT_SHIFT F  &hmr_l_2 LCTRL G    &hmr_r_2 RCTRL H  &hmr_r_2 RIGHT_SHIFT J  &hmr_r RIGHT_ALT K      &hmr_r RIGHT_GUI L    &hmr_r RIGHT_SHIFT COLON    &kp C_VOLUME_DOWN
-&kp LEFT_CONTROL  &hmr_l LEFT_CONTROL Z  &hmr_l LEFT_GUI X  &hmr_l LEFT_ALT C  &kp V                  &kp B               &kp N             &kp M                   &hmr_r RIGHT_ALT COMMA  &hmr_r RIGHT_GUI DOT  &hmr_r RIGHT_CONTROL MINUS  &kp ESCAPE
-                                                            &kp BACKSPACE      &lt_thumb 1 SPACE                                            &lt_thumb 2 ENTER
+                                 &kp Q                  &kp W              &kp E                  &kp R                  &kp T               &kp Y             &kp U                   &kp I                   &kp O                 &kp P
+&hmr_l LEFT_SHIFT C_VOLUME_DOWN  &hmr_l LEFT_SHIFT A    &kp S              &hmr_l LEFT_ALT D      &hmr_l_2 LEFT_SHIFT F  &hmr_l_2 LCTRL G    &hmr_r_2 RCTRL H  &hmr_r_2 RIGHT_SHIFT J  &hmr_r RIGHT_ALT K      &hmr_r RIGHT_GUI L    &hmr_r RIGHT_SHIFT COLON    &kp C_VOLUME_UP
+&kp LEFT_CONTROL                 &hmr_l LEFT_CONTROL Z  &hmr_l LEFT_GUI X  &hmr_l LEFT_ALT C      &kp V                  &kp B               &kp N             &kp M                   &hmr_r RIGHT_ALT COMMA  &hmr_r RIGHT_GUI DOT  &hmr_r RIGHT_CONTROL MINUS  &kp ESCAPE
+                                                                           &lt_thumb 3 BACKSPACE  &lt_thumb 1 SPACE                                            &lt_thumb 2 ENTER
             >;
         };
 
         layer1 {
             bindings = <
-       &none             &none                 &none             &none              &bootloader         &kp EQUAL         &kp LS(LEFT_BRACKET)  &kp RIGHT_BRACKET      &kp BACKSLASH      &kp LEFT_BRACKET
-&none  &kp LS(NUMBER_1)  &kp LS(NUMBER_2)      &kp LS(NUMBER_3)  &kp LS(NUMBER_4)   &kp LS(NUMBER_5)    &kp RS(NUMBER_6)  &kp RS(NUMBER_7)      &kp RS(NUMBER_8)       &kp RS(NUMBER_9)   &kp RS(INT1)      &none
-&none  &kp SLASH         &kp LS(SINGLE_QUOTE)  &kp MINUS         &kp LS(SEMICOLON)  &none               &kp RS(INT3)      &kp LS(EQUAL)         &kp RS(RIGHT_BRACKET)  &kp RS(BACKSLASH)  &kp INT3          &none
-                                               &trans            &trans                                                   &trans
+       &kp TILDE  &kp F7  &kp F8  &kp F9  &kp F12    &kp N7        &kp NUMBER_8  &kp NUMBER_9  &trans   &trans
+&none  &none      &kp F4  &kp F5  &kp F6  &kp F11    &kp NUMBER_4  &kp N5        &kp NUMBER_6  &trans   &kp SEMICOLON  &none
+&none  &none      &kp F1  &kp F2  &kp F3  &kp F10    &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp DOT  &kp MINUS      &none
+                          &trans  &trans                           &kp N0
             >;
         };
 
         layer2 {
             bindings = <
-       &kp F1        &kp F2                        &kp F3                        &kp F4                          &kp F5                       &kp F6                     &kp F7                           &kp F8                         &kp F9                         &kp F10
-&none  &kp NUMBER_1  &hmr_num_l LEFT_GUI NUMBER_2  &hmr_num_l LEFT_ALT NUMBER_3  &hmr_num_l LEFT_SHIFT NUMBER_4  &hmr_num_l LCTRL NUMBER_5    &hmr_num_r RCTRL NUMBER_6  &hmr_num_r RIGHT_SHIFT NUMBER_7  &hmr_num_r RIGHT_ALT NUMBER_8  &hmr_num_r RIGHT_GUI NUMBER_9  &kp NUMBER_0  &none
-&none  &kp SLASH     &kp LS(SINGLE_QUOTE)          &kp MINUS                     &kp LS(SEMICOLON)               &none                        &kp F11                    &kp F12                          &kp COMMA                      &kp DOT                        &none         &none
-                                                   &trans                        &trans                                                                                  &trans
+       &bt BT_SEL 0  &bt BT_SEL 1    &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &none      &kp LA(LEFT)  &kp UP         &kp LA(RIGHT)  &none
+&none  &none         &none           &none         &none         &none           &kp ENTER  &kp LEFT      &kp DOWN       &kp RIGHT      &none    &none
+&none  &bt BT_CLR    &bt BT_CLR_ALL  &none         &none         &none           &none      &kp PAGE_UP   &kp PAGE_DOWN  &kp HOME       &kp END  &none
+                                     &trans        &trans                                   &trans
             >;
         };
 
         layer3 {
             bindings = <
-       &none  &none         &none         &none           &none        &none         &none         &kp UP        &none         &bootloader
-&none  &mo 4  &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LCTRL    &none         &kp LEFT      &kp DOWN      &kp RIGHT     &none         &none
-&none  &none  &none         &none         &none           &none        &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &none
-                            &trans        &kp DELETE                                 &trans
+       &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &kp EXCL   &none         &kp TILDE               &none          &kp PLUS   &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PERCENT
+&none  &kp AT_SIGN       &kp SLASH          &kp DLLR   &kp ASTERISK  &kp CARET               &kp HASH       &kp MINUS  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp SEMICOLON  &none
+&none  &none             &none              &kp COLON  &none         &kp NON_US_BACKSLASH    &kp AMPERSAND  &kp EQUAL  &kp LESS_THAN         &kp GREATER_THAN       &kp QUESTION   &none
+                                            &trans     &kp DELETE                                           &trans
             >;
         };
 
