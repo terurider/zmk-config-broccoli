@@ -71,7 +71,7 @@ layers:
   - '2'
   - '3'
   - .
-  - '-'
+  - /
   - ''
   - {t: ▽, type: trans}
   - {type: held}
@@ -151,7 +151,7 @@ layers:
   - ''
   - {type: held}
   - $$mdi:backspace-reverse$$
-  - {t: ▽, type: trans}
+  - $$mdi:backspace-reverse$$
   layer4:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -269,3 +269,9 @@ combos:
   l: [game]
 - p: [10, 22, 35]
   k: {t: game, h: toggle}
+- p: [1, 3]
+  k: Tab
+- p: [1, 2, 3]
+  k: Sft+Tab
+- p: [14, 13]
+  k: $$mdi:backspace$$
