@@ -44,10 +44,10 @@
 
         layer3 {
             bindings = <
-       &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &kp EXCL   &none         &kp TILDE               &none          &kp PLUS    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PERCENT
-&none  &kp AT_SIGN       &kp SLASH          &kp DLLR   &kp ASTERISK  &kp CARET               &kp HASH       &kp MINUS   &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp SEMICOLON  &none
-&none  &none             &none              &kp COLON  &none         &kp NON_US_BACKSLASH    &kp AMPERSAND  &kp EQUAL   &kp LESS_THAN         &kp GREATER_THAN       &kp QUESTION   &none
-                                            &trans     &kp DELETE                                           &kp DELETE
+       &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &kp EXCL   &none         &kp TILDE        &kp INT_YEN    &kp PLUS    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PERCENT
+&none  &kp AT_SIGN       &kp SLASH          &kp DLLR   &kp ASTERISK  &kp CARET        &kp HASH       &kp MINUS   &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp SEMICOLON  &none
+&none  &none             &none              &kp COLON  &none         &kp BACKSLASH    &kp AMPERSAND  &kp EQUAL   &kp LESS_THAN         &kp GREATER_THAN       &kp QUESTION   &none
+                                            &trans     &kp DELETE                                    &kp DELETE
             >;
         };
 
