@@ -87,7 +87,7 @@ layers:
   - $$mdi:chevron-up$$
   - Alt+$$mdi:chevron-right$$
   - ''
-  - ''
+  - BRIGHTNESS DEC
   - ''
   - ''
   - ''
@@ -98,7 +98,7 @@ layers:
   - $$mdi:chevron-down$$
   - $$mdi:chevron-right$$
   - ''
-  - ''
+  - BRIGHTNESS INC
   - ''
   - BT CLR
   - BT CLR ALL
